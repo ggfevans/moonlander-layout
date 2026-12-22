@@ -145,69 +145,107 @@ rect.key { stroke-width: 1; }
 rect.key.trans { opacity: 0.55; }
 text.trans { opacity: 0.45; }
 rect.key.layer { stroke: #6d5dfc; stroke-width: 2; }
-</style>
-<g transform="translate(30, 0)" class="layer-Layer 0">
-<text x="0" y="28" class="label" id="Layer-0">Layer 0</text>
+
+rect.key.led-0006ff, rect.key.led-0006ff.held { fill: rgba(0,6,255,0.30); stroke: rgba(0,6,255,0.95); stroke-width: 1.5; opacity: 1; }
+rect.key.led-006cff, rect.key.led-006cff.held { fill: rgba(0,108,255,0.30); stroke: rgba(0,108,255,0.95); stroke-width: 1.5; opacity: 1; }
+rect.key.led-0072ff, rect.key.led-0072ff.held { fill: rgba(0,114,255,0.30); stroke: rgba(0,114,255,0.95); stroke-width: 1.5; opacity: 1; }
+rect.key.led-00a2ff, rect.key.led-00a2ff.held { fill: rgba(0,162,255,0.30); stroke: rgba(0,162,255,0.95); stroke-width: 1.5; opacity: 1; }
+rect.key.led-00deff, rect.key.led-00deff.held { fill: rgba(0,222,255,0.30); stroke: rgba(0,222,255,0.95); stroke-width: 1.5; opacity: 1; }
+rect.key.led-00f6ff, rect.key.led-00f6ff.held { fill: rgba(0,246,255,0.30); stroke: rgba(0,246,255,0.95); stroke-width: 1.5; opacity: 1; }
+rect.key.led-00ff6c, rect.key.led-00ff6c.held { fill: rgba(0,255,108,0.30); stroke: rgba(0,255,108,0.95); stroke-width: 1.5; opacity: 1; }
+rect.key.led-00ffd8, rect.key.led-00ffd8.held { fill: rgba(0,255,216,0.30); stroke: rgba(0,255,216,0.95); stroke-width: 1.5; opacity: 1; }
+rect.key.led-1fff54, rect.key.led-1fff54.held { fill: rgba(31,255,84,0.30); stroke: rgba(31,255,84,0.95); stroke-width: 1.5; opacity: 1; }
+rect.key.led-3088ff, rect.key.led-3088ff.held { fill: rgba(48,136,255,0.30); stroke: rgba(48,136,255,0.95); stroke-width: 1.5; opacity: 1; }
+rect.key.led-30ff5c, rect.key.led-30ff5c.held { fill: rgba(48,255,92,0.30); stroke: rgba(48,255,92,0.95); stroke-width: 1.5; opacity: 1; }
+rect.key.led-3891ff, rect.key.led-3891ff.held { fill: rgba(56,145,255,0.30); stroke: rgba(56,145,255,0.95); stroke-width: 1.5; opacity: 1; }
+rect.key.led-5fffe7, rect.key.led-5fffe7.held { fill: rgba(95,255,231,0.30); stroke: rgba(95,255,231,0.95); stroke-width: 1.5; opacity: 1; }
+rect.key.led-6c00ff, rect.key.led-6c00ff.held { fill: rgba(108,0,255,0.30); stroke: rgba(108,0,255,0.95); stroke-width: 1.5; opacity: 1; }
+rect.key.led-852bff, rect.key.led-852bff.held { fill: rgba(133,43,255,0.30); stroke: rgba(133,43,255,0.95); stroke-width: 1.5; opacity: 1; }
+rect.key.led-852cff, rect.key.led-852cff.held { fill: rgba(133,44,255,0.30); stroke: rgba(133,44,255,0.95); stroke-width: 1.5; opacity: 1; }
+rect.key.led-c8d1ff, rect.key.led-c8d1ff.held { fill: rgba(200,209,255,0.30); stroke: rgba(200,209,255,0.95); stroke-width: 1.5; opacity: 1; }
+rect.key.led-d6ff9b, rect.key.led-d6ff9b.held { fill: rgba(214,255,155,0.30); stroke: rgba(214,255,155,0.95); stroke-width: 1.5; opacity: 1; }
+rect.key.led-ff0000, rect.key.led-ff0000.held { fill: rgba(255,0,0,0.30); stroke: rgba(255,0,0,0.95); stroke-width: 1.5; opacity: 1; }
+rect.key.led-ff00f6, rect.key.led-ff00f6.held { fill: rgba(255,0,246,0.30); stroke: rgba(255,0,246,0.95); stroke-width: 1.5; opacity: 1; }
+rect.key.led-ff0f0f, rect.key.led-ff0f0f.held { fill: rgba(255,15,15,0.30); stroke: rgba(255,15,15,0.95); stroke-width: 1.5; opacity: 1; }
+rect.key.led-ff1818, rect.key.led-ff1818.held { fill: rgba(255,24,24,0.30); stroke: rgba(255,24,24,0.95); stroke-width: 1.5; opacity: 1; }
+rect.key.led-ff1c1c, rect.key.led-ff1c1c.held { fill: rgba(255,28,28,0.30); stroke: rgba(255,28,28,0.95); stroke-width: 1.5; opacity: 1; }
+rect.key.led-ff1e1e, rect.key.led-ff1e1e.held { fill: rgba(255,30,30,0.30); stroke: rgba(255,30,30,0.95); stroke-width: 1.5; opacity: 1; }
+rect.key.led-ff2525, rect.key.led-ff2525.held { fill: rgba(255,37,37,0.30); stroke: rgba(255,37,37,0.95); stroke-width: 1.5; opacity: 1; }
+rect.key.led-ff4d62, rect.key.led-ff4d62.held { fill: rgba(255,77,98,0.30); stroke: rgba(255,77,98,0.95); stroke-width: 1.5; opacity: 1; }
+rect.key.led-ff6600, rect.key.led-ff6600.held { fill: rgba(255,102,0,0.30); stroke: rgba(255,102,0,0.95); stroke-width: 1.5; opacity: 1; }
+rect.key.led-ff7fa9, rect.key.led-ff7fa9.held { fill: rgba(255,127,169,0.30); stroke: rgba(255,127,169,0.95); stroke-width: 1.5; opacity: 1; }
+rect.key.led-ff9600, rect.key.led-ff9600.held { fill: rgba(255,150,0,0.30); stroke: rgba(255,150,0,0.95); stroke-width: 1.5; opacity: 1; }
+rect.key.led-ff9e64, rect.key.led-ff9e64.held { fill: rgba(255,158,100,0.30); stroke: rgba(255,158,100,0.95); stroke-width: 1.5; opacity: 1; }
+rect.key.led-ffae00, rect.key.led-ffae00.held { fill: rgba(255,174,0,0.30); stroke: rgba(255,174,0,0.95); stroke-width: 1.5; opacity: 1; }
+rect.key.led-ffe8c8, rect.key.led-ffe8c8.held { fill: rgba(255,232,200,0.30); stroke: rgba(255,232,200,0.95); stroke-width: 1.5; opacity: 1; }
+rect.key.led-fff600, rect.key.led-fff600.held { fill: rgba(255,246,0,0.30); stroke: rgba(255,246,0,0.95); stroke-width: 1.5; opacity: 1; }
+rect.key.led-ffffff, rect.key.led-ffffff.held { fill: rgba(255,255,255,0.30); stroke: rgba(255,255,255,0.95); stroke-width: 1.5; opacity: 1; }</style>
+<g transform="translate(30, 0)" class="layer-Alpha">
+<text x="0" y="28" class="label" id="Alpha">Alpha</text>
 <g transform="translate(0, 56)">
-<g transform="translate(29, 51)" class="key keypos-0">
-<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key"/>
-<text x="0" y="0" class="key tap">=</text>
+<g transform="translate(29, 51)" class="key led-ff4d62 keypos-0">
+<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key led-ff4d62"/>
+<text x="0" y="0" class="key led-ff4d62 tap">Esc</text>
 </g>
-<g transform="translate(87, 51)" class="key keypos-1">
-<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key"/>
-<text x="0" y="0" class="key tap">1</text>
+<g transform="translate(87, 51)" class="key led-00ffd8 keypos-1">
+<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key led-00ffd8"/>
+<text x="0" y="0" class="key led-00ffd8 tap">1</text>
 </g>
-<g transform="translate(145, 36)" class="key keypos-2">
-<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key"/>
-<text x="0" y="0" class="key tap">2</text>
+<g transform="translate(145, 36)" class="key led-00ffd8 keypos-2">
+<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key led-00ffd8"/>
+<text x="0" y="0" class="key led-00ffd8 tap">2</text>
 </g>
-<g transform="translate(203, 29)" class="key keypos-3">
-<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key"/>
-<text x="0" y="0" class="key tap">3</text>
+<g transform="translate(203, 29)" class="key led-00ffd8 keypos-3">
+<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key led-00ffd8"/>
+<text x="0" y="0" class="key led-00ffd8 tap">3</text>
 </g>
-<g transform="translate(261, 36)" class="key keypos-4">
-<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key"/>
-<text x="0" y="0" class="key tap">4</text>
+<g transform="translate(261, 36)" class="key led-00ffd8 keypos-4">
+<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key led-00ffd8"/>
+<text x="0" y="0" class="key led-00ffd8 tap">4</text>
 </g>
-<g transform="translate(319, 44)" class="key keypos-5">
-<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key"/>
-<text x="0" y="0" class="key tap">5</text>
+<g transform="translate(319, 44)" class="key led-00ffd8 keypos-5">
+<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key led-00ffd8"/>
+<text x="0" y="0" class="key led-00ffd8 tap">5</text>
 </g>
-<g transform="translate(377, 44)" class="key keypos-6">
-<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key"/>
-<text x="0" y="0" class="key tap">←</text>
+<g transform="translate(377, 44)" class="key special led-ff9e64 keypos-6">
+<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key special led-ff9e64"/>
+<text x="0" y="0" class="key special led-ff9e64 tap">
+<tspan x="0" dy="-0.6em">Dance</tspan><tspan x="0" dy="1.2em">0</tspan>
+</text>
 </g>
-<g transform="translate(609, 44)" class="key keypos-7">
-<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key"/>
-<text x="0" y="0" class="key tap">→</text>
+<g transform="translate(609, 44)" class="key special led-ff9e64 keypos-7">
+<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key special led-ff9e64"/>
+<text x="0" y="0" class="key special led-ff9e64 tap">
+<tspan x="0" dy="-0.6em">Dance</tspan><tspan x="0" dy="1.2em">3</tspan>
+</text>
 </g>
-<g transform="translate(667, 44)" class="key keypos-8">
-<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key"/>
-<text x="0" y="0" class="key tap">6</text>
+<g transform="translate(667, 44)" class="key led-5fffe7 keypos-8">
+<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key led-5fffe7"/>
+<text x="0" y="0" class="key led-5fffe7 tap">6</text>
 </g>
-<g transform="translate(725, 36)" class="key keypos-9">
-<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key"/>
-<text x="0" y="0" class="key tap">7</text>
+<g transform="translate(725, 36)" class="key led-5fffe7 keypos-9">
+<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key led-5fffe7"/>
+<text x="0" y="0" class="key led-5fffe7 tap">7</text>
 </g>
-<g transform="translate(783, 29)" class="key keypos-10">
-<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key"/>
-<text x="0" y="0" class="key tap">8</text>
+<g transform="translate(783, 29)" class="key led-5fffe7 keypos-10">
+<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key led-5fffe7"/>
+<text x="0" y="0" class="key led-5fffe7 tap">8</text>
 </g>
-<g transform="translate(841, 36)" class="key keypos-11">
-<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key"/>
-<text x="0" y="0" class="key tap">9</text>
+<g transform="translate(841, 36)" class="key led-5fffe7 keypos-11">
+<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key led-5fffe7"/>
+<text x="0" y="0" class="key led-5fffe7 tap">9</text>
 </g>
-<g transform="translate(899, 51)" class="key keypos-12">
-<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key"/>
-<text x="0" y="0" class="key tap">0</text>
+<g transform="translate(899, 51)" class="key led-5fffe7 keypos-12">
+<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key led-5fffe7"/>
+<text x="0" y="0" class="key led-5fffe7 tap">0</text>
 </g>
-<g transform="translate(957, 51)" class="key keypos-13">
-<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key"/>
-<text x="0" y="0" class="key tap">-</text>
+<g transform="translate(957, 51)" class="key led-d6ff9b keypos-13">
+<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key led-d6ff9b"/>
+<text x="0" y="0" class="key led-d6ff9b tap">-</text>
 </g>
-<g transform="translate(29, 109)" class="key keypos-14">
-<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key"/>
-<text x="0" y="0" class="key tap">Del</text>
+<g transform="translate(29, 109)" class="key led-ff6600 keypos-14">
+<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key led-ff6600"/>
+<text x="0" y="0" class="key led-ff6600 tap">Tab</text>
 </g>
 <g transform="translate(87, 109)" class="key keypos-15">
 <rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key"/>
@@ -229,19 +267,17 @@ rect.key.layer { stroke: #6d5dfc; stroke-width: 2; }
 <rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key"/>
 <text x="0" y="0" class="key tap">T</text>
 </g>
-<g transform="translate(377, 102)" class="key layer keypos-20">
-<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key layer"/>
-<text x="0" y="0" class="key layer tap">
-<tspan x="0" dy="-0.9em">Layer</tspan><tspan x="0" dy="1.2em">1</tspan>
+<g transform="translate(377, 102)" class="key special led-ff9e64 keypos-20">
+<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key special led-ff9e64"/>
+<text x="0" y="0" class="key special led-ff9e64 tap">
+<tspan x="0" dy="-0.6em">Dance</tspan><tspan x="0" dy="1.2em">1</tspan>
 </text>
-<text x="0" y="25" class="key layer hold">toggle</text>
 </g>
-<g transform="translate(609, 102)" class="key layer keypos-21">
-<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key layer"/>
-<text x="0" y="0" class="key layer tap">
-<tspan x="0" dy="-0.9em">Layer</tspan><tspan x="0" dy="1.2em">1</tspan>
+<g transform="translate(609, 102)" class="key special led-ff9e64 keypos-21">
+<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key special led-ff9e64"/>
+<text x="0" y="0" class="key special led-ff9e64 tap">
+<tspan x="0" dy="-0.6em">Dance</tspan><tspan x="0" dy="1.2em">4</tspan>
 </text>
-<text x="0" y="25" class="key layer hold">toggle</text>
 </g>
 <g transform="translate(667, 102)" class="key keypos-22">
 <rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key"/>
@@ -263,13 +299,13 @@ rect.key.layer { stroke: #6d5dfc; stroke-width: 2; }
 <rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key"/>
 <text x="0" y="0" class="key tap">P</text>
 </g>
-<g transform="translate(957, 109)" class="key keypos-27">
-<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key"/>
-<text x="0" y="0" class="key tap">\</text>
+<g transform="translate(957, 109)" class="key trans keypos-27">
+<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key trans"/>
+<text x="0" y="0" class="key trans tap">▽</text>
 </g>
-<g transform="translate(29, 167)" class="key keypos-28">
-<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key"/>
-<text x="0" y="0" class="key tap">⌫</text>
+<g transform="translate(29, 167)" class="key led-852cff keypos-28">
+<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key led-852cff"/>
+<text x="0" y="0" class="key led-852cff tap">-</text>
 </g>
 <g transform="translate(87, 167)" class="key keypos-29">
 <rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key"/>
@@ -291,13 +327,15 @@ rect.key.layer { stroke: #6d5dfc; stroke-width: 2; }
 <rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key"/>
 <text x="0" y="0" class="key tap">G</text>
 </g>
-<g transform="translate(377, 160)" class="key keypos-34">
-<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key"/>
-<text x="0" y="0" class="key tap">Hyper</text>
+<g transform="translate(377, 160)" class="key special led-ff9e64 keypos-34">
+<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key special led-ff9e64"/>
+<text x="0" y="0" class="key special led-ff9e64 tap">
+<tspan x="0" dy="-0.6em">Dance</tspan><tspan x="0" dy="1.2em">2</tspan>
+</text>
 </g>
-<g transform="translate(609, 160)" class="key keypos-35">
-<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key"/>
-<text x="0" y="0" class="key tap">Meh</text>
+<g transform="translate(609, 160)" class="key led-ff9e64 keypos-35">
+<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key led-ff9e64"/>
+<text x="0" y="0" class="key led-ff9e64 tap">|</text>
 </g>
 <g transform="translate(667, 160)" class="key keypos-36">
 <rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key"/>
@@ -315,24 +353,23 @@ rect.key.layer { stroke: #6d5dfc; stroke-width: 2; }
 <rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key"/>
 <text x="0" y="0" class="key tap">L</text>
 </g>
-<g transform="translate(899, 167)" class="key layer keypos-40">
-<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key layer"/>
-<text x="0" y="0" class="key layer tap">;</text>
-<text x="0" y="25" class="key layer hold">Layer 2</text>
-</g>
-<g transform="translate(957, 167)" class="key mod keypos-41">
-<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key mod"/>
-<text x="0" y="0" class="key mod tap">&#x27;</text>
-<text x="0" y="25" class="key mod hold">Super</text>
-</g>
-<g transform="translate(29, 225)" class="key keypos-42">
+<g transform="translate(899, 167)" class="key keypos-40">
 <rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key"/>
-<text x="0" y="0" class="key tap">Shift</text>
+<text x="0" y="0" class="key tap">;</text>
 </g>
-<g transform="translate(87, 225)" class="key mod keypos-43">
-<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key mod"/>
-<text x="0" y="0" class="key mod tap">Z</text>
-<text x="0" y="25" class="key mod hold">Ctrl</text>
+<g transform="translate(957, 167)" class="key layer led-ff9e64 keypos-41">
+<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key layer led-ff9e64"/>
+<text x="0" y="0" class="key layer led-ff9e64 tap">Symbols</text>
+<text x="0" y="25" class="key layer led-ff9e64 hold">+Shift</text>
+</g>
+<g transform="translate(29, 225)" class="key mod led-0006ff keypos-42">
+<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key mod led-0006ff"/>
+<text x="0" y="0" class="key mod led-0006ff tap">Shift</text>
+<text x="0" y="25" class="key mod led-0006ff hold"><tspan style="font-size: 88%">one-shot</tspan></text>
+</g>
+<g transform="translate(87, 225)" class="key keypos-43">
+<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key"/>
+<text x="0" y="0" class="key tap">Z</text>
 </g>
 <g transform="translate(145, 210)" class="key keypos-44">
 <rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key"/>
@@ -366,93 +403,97 @@ rect.key.layer { stroke: #6d5dfc; stroke-width: 2; }
 <rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key"/>
 <text x="0" y="0" class="key tap">.</text>
 </g>
-<g transform="translate(899, 225)" class="key keypos-52">
-<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key"/>
-<text x="0" y="0" class="key tap">/</text>
-</g>
-<g transform="translate(957, 225)" class="key keypos-53">
-<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key"/>
-<text x="0" y="0" class="key tap">Shift</text>
-</g>
-<g transform="translate(29, 283)" class="key layer keypos-54">
-<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key layer"/>
-<text x="0" y="0" class="key layer tap">`</text>
-<text x="0" y="25" class="key layer hold">Layer 1</text>
-</g>
-<g transform="translate(87, 283)" class="key keypos-55">
-<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key"/>
-<text x="0" y="0" class="key tap">
-<tspan x="0" dy="-0.6em">Caps</tspan><tspan x="0" dy="1.2em">Word</tspan>
-</text>
-</g>
-<g transform="translate(145, 268)" class="key trans keypos-56">
-<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key trans"/>
-<text x="0" y="0" class="key trans tap">▽</text>
-</g>
-<g transform="translate(203, 261)" class="key keypos-57">
-<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key"/>
-<text x="0" y="0" class="key tap">←</text>
-</g>
-<g transform="translate(261, 268)" class="key keypos-58">
-<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key"/>
-<text x="0" y="0" class="key tap">→</text>
-</g>
-<g transform="translate(348, 290)" class="key mod keypos-59">
-<rect rx="7" ry="7" x="-56" y="-27" width="112" height="54" class="key mod"/>
-<text x="0" y="0" class="key mod tap">Menu</text>
-<text x="0" y="25" class="key mod hold">Alt</text>
-</g>
-<g transform="translate(638, 290)" class="key mod keypos-60">
-<rect rx="7" ry="7" x="-56" y="-27" width="112" height="54" class="key mod"/>
-<text x="0" y="0" class="key mod tap">Esc</text>
-<text x="0" y="25" class="key mod hold">Ctrl</text>
-</g>
-<g transform="translate(725, 268)" class="key keypos-61">
-<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key"/>
-<text x="0" y="0" class="key tap">↑</text>
-</g>
-<g transform="translate(783, 261)" class="key keypos-62">
-<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key"/>
-<text x="0" y="0" class="key tap">↓</text>
-</g>
-<g transform="translate(841, 268)" class="key keypos-63">
-<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key"/>
-<text x="0" y="0" class="key tap">[</text>
-</g>
-<g transform="translate(899, 283)" class="key mod keypos-64">
+<g transform="translate(899, 225)" class="key mod keypos-52">
 <rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key mod"/>
-<text x="0" y="0" class="key mod tap">]</text>
-<text x="0" y="25" class="key mod hold">Ctrl</text>
+<text x="0" y="0" class="key mod tap">/</text>
+<text x="0" y="25" class="key mod hold">\</text>
 </g>
-<g transform="translate(957, 283)" class="key layer keypos-65">
-<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key layer"/>
-<text x="0" y="0" class="key layer tap">
-<tspan x="0" dy="-0.6em">Layer</tspan><tspan x="0" dy="1.2em">1</tspan>
+<g transform="translate(957, 225)" class="key layer led-ff9e64 keypos-53">
+<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key layer led-ff9e64"/>
+<text x="0" y="0" class="key layer led-ff9e64 tap">Symbols</text>
+<text x="0" y="25" class="key layer led-ff9e64 hold">go to</text>
+</g>
+<g transform="translate(29, 283)" class="key led-00a2ff keypos-54">
+<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key led-00a2ff"/>
+<text x="0" y="0" class="key led-00a2ff tap">Ctrl</text>
+</g>
+<g transform="translate(87, 283)" class="key led-00a2ff keypos-55">
+<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key led-00a2ff"/>
+<text x="0" y="0" class="key led-00a2ff tap">Alt</text>
+</g>
+<g transform="translate(145, 268)" class="key trans led-ff2525 keypos-56">
+<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key trans led-ff2525"/>
+<text x="0" y="0" class="key trans led-ff2525 tap">▽</text>
+</g>
+<g transform="translate(203, 261)" class="key led-00a2ff keypos-57">
+<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key led-00a2ff"/>
+<text x="0" y="0" class="key led-00a2ff tap">←</text>
+</g>
+<g transform="translate(261, 268)" class="key led-00a2ff keypos-58">
+<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key led-00a2ff"/>
+<text x="0" y="0" class="key led-00a2ff tap">→</text>
+</g>
+<g transform="translate(348, 290)" class="key led-c8d1ff keypos-59">
+<rect rx="7" ry="7" x="-56" y="-27" width="112" height="54" class="key led-c8d1ff"/>
+<text x="0" y="0" class="key led-c8d1ff tap">Super</text>
+</g>
+<g transform="translate(638, 290)" class="key led-c8d1ff keypos-60">
+<rect rx="7" ry="7" x="-56" y="-27" width="112" height="54" class="key led-c8d1ff"/>
+<text x="0" y="0" class="key led-c8d1ff tap">
+<tspan x="0" dy="-0.6em">Meh+</tspan><tspan x="0" dy="1.2em">Space</tspan>
 </text>
 </g>
-<g transform="translate(319, 362)" class="key keypos-66">
-<rect rx="7" ry="7" x="-27" y="-42" width="54" height="83" class="key"/>
-<text x="0" y="0" class="key tap">Space</text>
+<g transform="translate(725, 268)" class="key led-00a2ff keypos-61">
+<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key led-00a2ff"/>
+<text x="0" y="0" class="key led-00a2ff tap">↑</text>
 </g>
-<g transform="translate(377, 362)" class="key keypos-67">
-<rect rx="7" ry="7" x="-27" y="-42" width="54" height="83" class="key"/>
-<text x="0" y="0" class="key tap">⌫</text>
+<g transform="translate(783, 261)" class="key led-00a2ff keypos-62">
+<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key led-00a2ff"/>
+<text x="0" y="0" class="key led-00a2ff tap">↓</text>
 </g>
-<g transform="translate(435, 362)" class="key keypos-68">
-<rect rx="7" ry="7" x="-27" y="-42" width="54" height="83" class="key"/>
-<text x="0" y="0" class="key tap">Super</text>
+<g transform="translate(841, 268)" class="key led-d6ff9b keypos-63">
+<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key led-d6ff9b"/>
+<text x="0" y="0" class="key led-d6ff9b tap">
+<tspan x="0" dy="-0.6em">RGB</tspan><tspan x="0" dy="1.2em">Mode</tspan>
+</text>
 </g>
-<g transform="translate(551, 362)" class="key keypos-69">
-<rect rx="7" ry="7" x="-27" y="-42" width="54" height="83" class="key"/>
-<text x="0" y="0" class="key tap">Alt</text>
+<g transform="translate(899, 283)" class="key led-d6ff9b keypos-64">
+<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key led-d6ff9b"/>
+<text x="0" y="0" class="key led-d6ff9b tap">
+<tspan x="0" dy="-0.6em">RGB</tspan><tspan x="0" dy="1.2em">Spd+</tspan>
+</text>
 </g>
-<g transform="translate(609, 362)" class="key keypos-70">
-<rect rx="7" ry="7" x="-27" y="-42" width="54" height="83" class="key"/>
-<text x="0" y="0" class="key tap">Tab</text>
+<g transform="translate(957, 283)" class="key led-c8d1ff keypos-65">
+<rect rx="7" ry="7" x="-27" y="-27" width="54" height="54" class="key led-c8d1ff"/>
+<text x="0" y="0" class="key led-c8d1ff tap">Enter</text>
 </g>
-<g transform="translate(667, 362)" class="key keypos-71">
-<rect rx="7" ry="7" x="-27" y="-42" width="54" height="83" class="key"/>
-<text x="0" y="0" class="key tap">Enter</text>
+<g transform="translate(319, 362)" class="key led-c8d1ff keypos-66">
+<rect rx="7" ry="7" x="-27" y="-42" width="54" height="83" class="key led-c8d1ff"/>
+<text x="0" y="0" class="key led-c8d1ff tap">⌫</text>
+</g>
+<g transform="translate(377, 362)" class="key led-c8d1ff keypos-67">
+<rect rx="7" ry="7" x="-27" y="-42" width="54" height="83" class="key led-c8d1ff"/>
+<text x="0" y="0" class="key led-c8d1ff tap">Space</text>
+</g>
+<g transform="translate(435, 362)" class="key mod led-c8d1ff keypos-68">
+<rect rx="7" ry="7" x="-27" y="-42" width="54" height="83" class="key mod led-c8d1ff"/>
+<text x="0" y="0" class="key mod led-c8d1ff tap">Shift</text>
+<text x="0" y="40" class="key mod led-c8d1ff hold"><tspan style="font-size: 88%">one-shot</tspan></text>
+</g>
+<g transform="translate(551, 362)" class="key special led-c8d1ff keypos-69">
+<rect rx="7" ry="7" x="-27" y="-42" width="54" height="83" class="key special led-c8d1ff"/>
+<text x="0" y="0" class="key special led-c8d1ff tap">
+<tspan x="0" dy="-0.6em">Dance</tspan><tspan x="0" dy="1.2em">5</tspan>
+</text>
+</g>
+<g transform="translate(609, 362)" class="key led-c8d1ff keypos-70">
+<rect rx="7" ry="7" x="-27" y="-42" width="54" height="83" class="key led-c8d1ff"/>
+<text x="0" y="0" class="key led-c8d1ff tap">Space</text>
+</g>
+<g transform="translate(667, 362)" class="key mod led-c8d1ff keypos-71">
+<rect rx="7" ry="7" x="-27" y="-42" width="54" height="83" class="key mod led-c8d1ff"/>
+<text x="0" y="0" class="key mod led-c8d1ff tap">Shift</text>
+<text x="0" y="40" class="key mod led-c8d1ff hold"><tspan style="font-size: 88%">one-shot</tspan></text>
 </g>
 </g>
 </g>

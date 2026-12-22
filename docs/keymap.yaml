@@ -1,49 +1,49 @@
 layers:
-  "Layer 0":
-  - {"t": "="}
-  - {"t": "1"}
-  - {"t": "2"}
-  - {"t": "3"}
-  - {"t": "4"}
-  - {"t": "5"}
-  - {"t": "←"}
-  - {"t": "→"}
-  - {"t": "6"}
-  - {"t": "7"}
-  - {"t": "8"}
-  - {"t": "9"}
-  - {"t": "0"}
-  - {"t": "-"}
-  - {"t": "Del"}
+  "Alpha":
+  - {"t": "Esc", "type": "led-ff4d62"}
+  - {"t": "1", "type": "led-00ffd8"}
+  - {"t": "2", "type": "led-00ffd8"}
+  - {"t": "3", "type": "led-00ffd8"}
+  - {"t": "4", "type": "led-00ffd8"}
+  - {"t": "5", "type": "led-00ffd8"}
+  - {"t": "Dance 0", "type": "special led-ff9e64"}
+  - {"t": "Dance 3", "type": "special led-ff9e64"}
+  - {"t": "6", "type": "led-5fffe7"}
+  - {"t": "7", "type": "led-5fffe7"}
+  - {"t": "8", "type": "led-5fffe7"}
+  - {"t": "9", "type": "led-5fffe7"}
+  - {"t": "0", "type": "led-5fffe7"}
+  - {"t": "-", "type": "led-d6ff9b"}
+  - {"t": "Tab", "type": "led-ff6600"}
   - {"t": "Q"}
   - {"t": "W"}
   - {"t": "E"}
   - {"t": "R"}
   - {"t": "T"}
-  - {"t": "Layer 1", "h": "toggle", "type": "layer"}
-  - {"t": "Layer 1", "h": "toggle", "type": "layer"}
+  - {"t": "Dance 1", "type": "special led-ff9e64"}
+  - {"t": "Dance 4", "type": "special led-ff9e64"}
   - {"t": "Y"}
   - {"t": "U"}
   - {"t": "I"}
   - {"t": "O"}
   - {"t": "P"}
-  - {"t": "\\"}
-  - {"t": "⌫"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "-", "type": "led-852cff"}
   - {"t": "A"}
   - {"t": "S"}
   - {"t": "D"}
   - {"t": "F"}
   - {"t": "G"}
-  - {"t": "Hyper"}
-  - {"t": "Meh"}
+  - {"t": "Dance 2", "type": "special led-ff9e64"}
+  - {"t": "|", "type": "led-ff9e64"}
   - {"t": "H"}
   - {"t": "J"}
   - {"t": "K"}
   - {"t": "L"}
-  - {"t": ";", "h": "Layer 2", "type": "layer"}
-  - {"t": "'", "h": "Super", "type": "mod"}
-  - {"t": "Shift"}
-  - {"t": "Z", "h": "Ctrl", "type": "mod"}
+  - {"t": ";"}
+  - {"t": "Symbols", "h": "+Shift", "type": "layer led-ff9e64"}
+  - {"t": "Shift", "h": "one-shot", "type": "mod led-0006ff"}
+  - {"t": "Z"}
   - {"t": "X"}
   - {"t": "C"}
   - {"t": "V"}
@@ -52,101 +52,446 @@ layers:
   - {"t": "M"}
   - {"t": ","}
   - {"t": "."}
-  - {"t": "/"}
-  - {"t": "Shift"}
-  - {"t": "`", "h": "Layer 1", "type": "layer"}
-  - {"t": "Caps Word"}
+  - {"t": "/", "h": "\\", "type": "mod"}
+  - {"t": "Symbols", "h": "go to", "type": "layer led-ff9e64"}
+  - {"t": "Ctrl", "type": "led-00a2ff"}
+  - {"t": "Alt", "type": "led-00a2ff"}
+  - {"t": "▽", "type": "trans led-ff2525"}
+  - {"t": "←", "type": "led-00a2ff"}
+  - {"t": "→", "type": "led-00a2ff"}
+  - {"t": "Super", "type": "led-c8d1ff"}
+  - {"t": "Meh+Space", "type": "led-c8d1ff"}
+  - {"t": "↑", "type": "led-00a2ff"}
+  - {"t": "↓", "type": "led-00a2ff"}
+  - {"t": "RGB Mode", "type": "led-d6ff9b"}
+  - {"t": "RGB Spd+", "type": "led-d6ff9b"}
+  - {"t": "Enter", "type": "led-c8d1ff"}
+  - {"t": "⌫", "type": "led-c8d1ff"}
+  - {"t": "Space", "type": "led-c8d1ff"}
+  - {"t": "Shift", "h": "one-shot", "type": "mod led-c8d1ff"}
+  - {"t": "Dance 5", "type": "special led-c8d1ff"}
+  - {"t": "Space", "type": "led-c8d1ff"}
+  - {"t": "Shift", "h": "one-shot", "type": "mod led-c8d1ff"}
+  "Symbols":
+  - {"t": "▽", "type": "trans led-006cff"}
+  - {"t": "▽", "type": "trans led-006cff"}
+  - {"t": "▽", "type": "trans led-006cff"}
+  - {"t": "▽", "type": "trans led-006cff"}
+  - {"t": "▽", "type": "trans led-006cff"}
+  - {"t": "▽", "type": "trans led-006cff"}
+  - {"t": "▽", "type": "trans led-006cff"}
+  - {"t": "▽", "type": "trans led-006cff"}
+  - {"t": "▽", "type": "trans led-006cff"}
+  - {"t": "▽", "type": "trans led-006cff"}
+  - {"t": "▽", "type": "trans led-006cff"}
+  - {"t": "▽", "type": "trans led-006cff"}
+  - {"t": "▽", "type": "trans led-006cff"}
+  - {"t": "▽", "type": "trans led-006cff"}
+  - {"t": "▽", "type": "trans led-006cff"}
+  - {"t": "`", "type": "led-fff600"}
+  - {"t": "%", "type": "led-fff600"}
+  - {"t": "{", "type": "led-fff600"}
+  - {"t": "}", "type": "led-fff600"}
+  - {"t": "▽", "type": "trans led-006cff"}
+  - {"t": "▽", "type": "trans led-006cff"}
+  - {"t": "▽", "type": "trans led-006cff"}
+  - {"t": "~", "type": "led-fff600"}
+  - {"t": "!", "type": "led-fff600"}
+  - {"t": "&", "type": "led-fff600"}
+  - {"t": "|", "type": "led-fff600"}
+  - {"t": "^", "type": "led-fff600"}
+  - {"t": "▽", "type": "trans led-006cff"}
+  - {"t": "▽", "type": "trans led-006cff"}
+  - {"t": "#", "type": "led-fff600"}
+  - {"t": "\"", "type": "led-fff600"}
+  - {"t": "(", "type": "led-fff600"}
+  - {"t": ")", "type": "led-fff600"}
+  - {"t": "Caps Word", "type": "led-ff6600"}
+  - {"t": "▽", "type": "trans led-006cff"}
+  - {"t": "▽", "type": "trans led-006cff"}
+  - {"t": "▽", "type": "trans led-006cff"}
+  - {"t": "=", "type": "led-fff600"}
+  - {"t": ":", "type": "led-fff600"}
+  - {"t": "+", "type": "led-fff600"}
+  - {"t": "-", "type": "led-fff600"}
+  - {"t": "▽", "type": "trans held led-006cff"}
+  - {"t": "▽", "type": "trans led-006cff"}
+  - {"t": "$", "type": "led-fff600"}
+  - {"t": "'", "type": "led-fff600"}
+  - {"t": "[", "type": "led-fff600"}
+  - {"t": "]", "type": "led-fff600"}
+  - {"t": "PrtSc", "type": "led-006cff"}
+  - {"t": "▽", "type": "trans led-006cff"}
+  - {"t": "@", "type": "led-fff600"}
+  - {"t": "*", "type": "led-fff600"}
+  - {"t": "\\", "type": "led-fff600"}
+  - {"t": "_", "type": "led-fff600"}
+  - {"t": "Games", "h": "go to", "type": "layer led-ff00f6"}
+  - {"t": "▽", "type": "trans led-006cff"}
+  - {"t": "▽", "type": "trans led-006cff"}
+  - {"t": "▽", "type": "trans led-006cff"}
+  - {"t": "▽", "type": "trans led-006cff"}
+  - {"t": "▽", "type": "trans led-006cff"}
+  - {"t": "▽", "type": "trans led-006cff"}
+  - {"t": "▽", "type": "trans led-006cff"}
+  - {"t": "▽", "type": "trans led-006cff"}
+  - {"t": "▽", "type": "trans led-006cff"}
+  - {"t": "▽", "type": "trans led-006cff"}
+  - {"t": "▽", "type": "trans led-006cff"}
+  - {"t": "▽", "type": "trans led-006cff"}
+  - {"t": "Ctrl", "type": "led-ff6600"}
+  - {"t": "▽", "type": "trans led-006cff"}
+  - {"t": "▽", "type": "trans led-006cff"}
+  - {"t": "▽", "type": "trans led-006cff"}
+  - {"t": "▽", "type": "trans led-006cff"}
+  - {"t": "Shift", "type": "led-ff6600"}
+  "Games":
+  - {"t": "Esc", "type": "led-0072ff"}
+  - {"t": "1", "h": "6", "type": "mod led-30ff5c"}
+  - {"t": "2", "h": "7", "type": "mod led-30ff5c"}
+  - {"t": "3", "h": "8", "type": "mod led-30ff5c"}
+  - {"t": "4", "h": "9", "type": "mod led-30ff5c"}
+  - {"t": "5", "h": "0", "type": "mod led-30ff5c"}
+  - {"t": "6", "type": "led-1fff54"}
+  - {"t": "▽", "type": "trans led-1fff54"}
+  - {"t": "F1", "h": "F7", "type": "mod led-0072ff"}
+  - {"t": "F2", "h": "F8", "type": "mod led-0072ff"}
+  - {"t": "F3", "h": "F9", "type": "mod led-0072ff"}
+  - {"t": "F4", "h": "F10", "type": "mod led-0072ff"}
+  - {"t": "F5", "h": "F11", "type": "mod led-0072ff"}
+  - {"t": "F6", "h": "F12", "type": "mod led-0072ff"}
+  - {"t": "Tab", "type": "led-0072ff"}
+  - {"t": "Q", "type": "led-1fff54"}
+  - {"t": "W", "type": "led-6c00ff"}
+  - {"t": "E", "type": "led-1fff54"}
+  - {"t": "R", "type": "led-1fff54"}
+  - {"t": "T", "type": "led-1fff54"}
+  - {"t": "▽", "type": "trans led-1fff54"}
+  - {"t": "▽", "type": "trans led-1fff54"}
+  - {"t": "Y", "type": "led-1fff54"}
+  - {"t": "U", "type": "led-1fff54"}
+  - {"t": "I", "type": "led-1fff54"}
+  - {"t": "O", "type": "led-1fff54"}
+  - {"t": "P", "type": "led-1fff54"}
+  - {"t": "▽", "type": "trans led-1fff54"}
+  - {"t": "▽", "type": "trans led-ff6600"}
+  - {"t": "A", "type": "led-6c00ff"}
+  - {"t": "S", "type": "led-6c00ff"}
+  - {"t": "D", "type": "led-6c00ff"}
+  - {"t": "F", "type": "led-1fff54"}
+  - {"t": "G", "type": "led-1fff54"}
+  - {"t": "`", "type": "led-fff600"}
+  - {"t": "▽", "type": "trans led-1fff54"}
+  - {"t": "H", "type": "led-1fff54"}
+  - {"t": "J", "type": "led-1fff54"}
+  - {"t": "K", "type": "led-1fff54"}
+  - {"t": "L", "type": "led-1fff54"}
+  - {"t": ";", "type": "led-1fff54"}
+  - {"t": "▽", "type": "trans led-1fff54"}
+  - {"t": "Shift", "type": "led-ff6600"}
+  - {"t": "Z", "type": "led-1fff54"}
+  - {"t": "X", "type": "led-1fff54"}
+  - {"t": "C", "type": "led-1fff54"}
+  - {"t": "V", "type": "led-1fff54"}
+  - {"t": "B", "type": "led-1fff54"}
+  - {"t": "N", "type": "led-1fff54"}
+  - {"t": "M", "type": "led-1fff54"}
+  - {"t": ",", "type": "led-1fff54"}
+  - {"t": ".", "type": "led-1fff54"}
+  - {"t": "/", "type": "led-1fff54"}
+  - {"t": "SC", "h": "go to", "type": "layer led-ff00f6"}
+  - {"t": "Ctrl", "type": "led-1fff54"}
+  - {"t": "Alt", "type": "led-1fff54"}
+  - {"t": "▽", "type": "trans led-1fff54"}
+  - {"t": "▽", "type": "trans led-1fff54"}
+  - {"t": "Space", "type": "led-0072ff"}
+  - {"t": "⌫", "type": "led-1fff54"}
+  - {"t": "▽", "type": "trans led-1fff54"}
+  - {"t": "▽", "type": "trans led-1fff54"}
+  - {"t": "▽", "type": "trans led-1fff54"}
+  - {"t": "▽", "type": "trans led-1fff54"}
+  - {"t": "▽", "type": "trans led-1fff54"}
+  - {"t": "▽", "type": "trans led-1fff54"}
+  - {"t": "▽", "type": "trans led-0072ff"}
+  - {"t": "▽", "type": "trans led-1fff54"}
+  - {"t": "▽", "type": "trans led-1fff54"}
+  - {"t": "▽", "type": "trans led-1fff54"}
+  - {"t": "▽", "type": "trans led-1fff54"}
+  - {"t": "▽", "type": "trans led-1fff54"}
+  "SC":
+  - {"t": "Esc", "h": "Shift", "type": "mod led-ffffff"}
+  - {"t": "1", "type": "led-ff1e1e"}
+  - {"t": "2", "type": "led-ff7fa9"}
+  - {"t": "3", "type": "led-ff1818"}
+  - {"t": "4", "type": "led-ff9600"}
+  - {"t": "5", "type": "led-ff9600"}
+  - {"t": "6", "type": "led-ff9600"}
   - {"t": "▽", "type": "trans"}
-  - {"t": "←"}
-  - {"t": "→"}
-  - {"t": "Menu", "h": "Alt", "type": "mod"}
-  - {"t": "Esc", "h": "Ctrl", "type": "mod"}
-  - {"t": "↑"}
-  - {"t": "↓"}
-  - {"t": "["}
-  - {"t": "]", "h": "Ctrl", "type": "mod"}
-  - {"t": "Layer 1", "type": "layer"}
-  - {"t": "Space"}
-  - {"t": "⌫"}
-  - {"t": "Super"}
-  - {"t": "Alt"}
-  - {"t": "Tab"}
-  - {"t": "Enter"}
-  "Layer 1":
-  - {"t": "Esc"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "Tab", "type": "led-ffffff"}
+  - {"t": "Q", "type": "led-3088ff"}
+  - {"t": "W", "type": "led-3088ff"}
+  - {"t": "E", "type": "led-3088ff"}
+  - {"t": "R", "type": "led-3088ff"}
+  - {"t": "T", "type": "led-3088ff"}
+  - {"t": "⌫", "type": "led-00ff6c"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "A", "type": "led-00deff"}
+  - {"t": "S", "type": "led-00deff"}
+  - {"t": "D", "type": "led-3088ff"}
+  - {"t": "F", "type": "led-3088ff"}
+  - {"t": "G", "type": "led-3088ff"}
+  - {"t": "L", "type": "led-3088ff"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "Shift", "type": "led-ffffff"}
+  - {"t": "Z", "type": "led-3088ff"}
+  - {"t": "X", "type": "led-3088ff"}
+  - {"t": "C", "type": "led-3088ff"}
+  - {"t": "V", "type": "led-3088ff"}
+  - {"t": "B", "type": "led-3088ff"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "M&B", "h": "go to", "type": "layer led-852cff"}
+  - {"t": "Ctrl", "type": "led-852cff"}
+  - {"t": "F5", "type": "led-852cff"}
+  - {"t": "F6", "type": "led-852cff"}
+  - {"t": "F7", "type": "led-852cff"}
+  - {"t": "U", "type": "led-3088ff"}
+  - {"t": "M", "type": "led-00ff6c"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "Space", "type": "led-00ff6c"}
+  - {"t": "H", "type": "led-3891ff"}
   - {"t": "F1"}
-  - {"t": "F2"}
-  - {"t": "F3"}
-  - {"t": "F4"}
-  - {"t": "F5"}
-  - {"t": "▽", "type": "trans"}
-  - {"t": "▽", "type": "trans"}
-  - {"t": "F6"}
-  - {"t": "F7"}
-  - {"t": "F8"}
-  - {"t": "F9"}
-  - {"t": "F10"}
-  - {"t": "F11"}
-  - {"t": "▽", "type": "trans"}
-  - {"t": "!"}
-  - {"t": "@"}
-  - {"t": "{"}
-  - {"t": "}"}
-  - {"t": "|"}
-  - {"t": "▽", "type": "trans"}
-  - {"t": "▽", "type": "trans"}
-  - {"t": "↑"}
-  - {"t": "7"}
-  - {"t": "8"}
-  - {"t": "9"}
-  - {"t": "*"}
-  - {"t": "F12"}
-  - {"t": "▽", "type": "trans"}
-  - {"t": "#"}
-  - {"t": "$"}
-  - {"t": "("}
-  - {"t": ")"}
-  - {"t": "`"}
-  - {"t": "▽", "type": "trans"}
-  - {"t": "▽", "type": "trans"}
-  - {"t": "↓"}
-  - {"t": "4"}
-  - {"t": "5"}
-  - {"t": "6"}
-  - {"t": "+"}
   - {"t": "▽", "type": "trans"}
   - {"t": "▽", "type": "trans"}
   - {"t": "▽", "type": "trans"}
-  - {"t": "^"}
-  - {"t": "["}
-  - {"t": "]"}
-  - {"t": "~"}
-  - {"t": "&"}
-  - {"t": "1"}
-  - {"t": "2"}
-  - {"t": "3"}
-  - {"t": "\\"}
+  "M&B":
+  - {"t": "Esc", "type": "led-ffffff"}
+  - {"t": "1", "type": "led-ffae00"}
+  - {"t": "2", "type": "led-ffae00"}
+  - {"t": "3", "type": "led-ffae00"}
+  - {"t": "4", "type": "led-ffae00"}
+  - {"t": "5", "type": "led-ffae00"}
+  - {"t": "6", "type": "led-ffae00"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "`", "type": "led-ffffff"}
+  - {"t": "Q", "type": "led-ff0000"}
+  - {"t": "W", "type": "led-00ff6c"}
+  - {"t": "E", "type": "led-3891ff"}
+  - {"t": "R", "type": "led-3891ff"}
+  - {"t": "T", "type": "led-ffffff"}
+  - {"t": "7", "type": "led-ffae00"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "▽", "type": "trans led-ffe8c8"}
+  - {"t": "A", "type": "led-00ff6c"}
+  - {"t": "S", "type": "led-00ff6c"}
+  - {"t": "D", "type": "led-00ff6c"}
+  - {"t": "F", "type": "led-3891ff"}
+  - {"t": "G", "type": "led-ff1c1c"}
+  - {"t": "8", "type": "led-ffae00"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "Ctrl", "type": "led-ffe8c8"}
+  - {"t": "Z", "type": "led-3891ff"}
+  - {"t": "X", "type": "led-3891ff"}
+  - {"t": "C", "type": "led-ffffff"}
+  - {"t": "V", "type": "led-ffffff"}
+  - {"t": "B", "type": "led-ffffff"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "Config", "h": "go to", "type": "layer led-ffae00"}
+  - {"t": "1", "type": "led-00f6ff"}
+  - {"t": "2", "type": "led-00f6ff"}
+  - {"t": "3", "type": "led-00f6ff"}
+  - {"t": "4", "type": "led-00f6ff"}
+  - {"t": "Tab", "type": "led-ff1c1c"}
+  - {"t": "Space", "h": "m&B mome", "type": "layer led-852bff"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "Shift", "type": "led-ffe8c8"}
+  - {"t": "Space", "type": "led-ffe8c8"}
+  - {"t": "Alt", "type": "led-ffe8c8"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  "m&B mome":
+  - {"t": "Esc", "type": "led-ff0000"}
+  - {"t": "F1", "type": "led-852cff"}
+  - {"t": "F2", "type": "led-852cff"}
+  - {"t": "F3", "type": "led-852cff"}
+  - {"t": "F4", "type": "led-852cff"}
+  - {"t": "F5", "type": "led-852cff"}
+  - {"t": "F6", "type": "led-852cff"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "", "type": "led-ff0000"}
+  - {"t": "", "type": "led-ff0000"}
+  - {"t": "W", "type": "led-ff0000"}
+  - {"t": "", "type": "led-ff0000"}
+  - {"t": "", "type": "led-ff0000"}
+  - {"t": "", "type": "led-ff0000"}
+  - {"t": "F7", "type": "led-852cff"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "", "type": "led-ff0000"}
+  - {"t": "A", "type": "led-ff0000"}
+  - {"t": "S", "type": "led-ff0000"}
+  - {"t": "D", "type": "led-ff0000"}
+  - {"t": "", "type": "led-ff0000"}
+  - {"t": "", "type": "led-ff0000"}
+  - {"t": "F8", "type": "led-852cff"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "", "type": "led-ff0000"}
+  - {"t": "", "type": "led-ff0000"}
+  - {"t": "", "type": "led-ff0000"}
+  - {"t": "", "type": "led-ff0000"}
+  - {"t": "", "type": "led-ff0000"}
+  - {"t": "F9", "type": "led-852cff"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "", "type": "led-ff0000"}
+  - {"t": "", "type": "led-ff0000"}
+  - {"t": "", "type": "led-ff0000"}
+  - {"t": "", "type": "led-ff0000"}
+  - {"t": "", "type": "led-ff0000"}
+  - {"t": "▽", "type": "trans held led-852cff"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "Shift", "type": "led-ffe8c8"}
+  - {"t": "▽", "type": "trans led-ffe8c8"}
+  - {"t": "Alt", "type": "led-ffe8c8"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  - {"t": "▽", "type": "trans led-ff0000"}
+  "Config":
   - {"t": "▽", "type": "trans"}
-  - {"t": "▽", "type": "trans held"}
-  - {"t": ","}
-  - {"t": "Colour"}
-  - {"t": "Colour"}
-  - {"t": "Colour"}
-  - {"t": "RGB Mode"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "RGB Spd−", "type": "led-ff0f0f"}
+  - {"t": "RGB Spd+", "type": "led-ff0f0f"}
+  - {"t": "Layer LEDs", "type": "led-ff0f0f"}
   - {"t": "RGB"}
   - {"t": "▽", "type": "trans"}
-  - {"t": "."}
-  - {"t": "0"}
-  - {"t": "="}
-  - {"t": "▽", "type": "trans held"}
-  - {"t": "RGB Bri−"}
-  - {"t": "RGB Bri+"}
-  - {"t": "Layer LEDs"}
-  - {"t": "RGB Solid"}
-  - {"t": "Hue−"}
-  - {"t": "Hue+"}
-  "Layer 2":
-  - {"t": "Audio"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "RGB Bri−", "type": "led-ff0f0f"}
+  - {"t": "RGB Bri+", "type": "led-ff0f0f"}
+  - {"t": "RGB Mode", "type": "led-ff0f0f"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "Hue−", "type": "led-ff0f0f"}
+  - {"t": "Hue+", "type": "led-ff0f0f"}
+  - {"t": "RGB", "type": "led-ff0f0f"}
+  - {"t": "▽", "type": "trans"}
+  - {"t": "Alpha", "h": "go to", "type": "layer led-ff00f6"}
   - {"t": "▽", "type": "trans"}
   - {"t": "▽", "type": "trans"}
   - {"t": "▽", "type": "trans"}
@@ -159,62 +504,9 @@ layers:
   - {"t": "▽", "type": "trans"}
   - {"t": "▽", "type": "trans"}
   - {"t": "▽", "type": "trans"}
-  - {"t": "Boot"}
-  - {"t": "Music"}
+  - {"t": "Ctrl+Alt+Del", "type": "led-006cff"}
   - {"t": "▽", "type": "trans"}
   - {"t": "▽", "type": "trans"}
-  - {"t": "M↑"}
+  - {"t": "Sleep"}
   - {"t": "▽", "type": "trans"}
-  - {"t": "▽", "type": "trans"}
-  - {"t": "▽", "type": "trans"}
-  - {"t": "▽", "type": "trans"}
-  - {"t": "▽", "type": "trans"}
-  - {"t": "▽", "type": "trans"}
-  - {"t": "▽", "type": "trans"}
-  - {"t": "▽", "type": "trans"}
-  - {"t": "▽", "type": "trans"}
-  - {"t": "▽", "type": "trans"}
-  - {"t": "Music Mode"}
-  - {"t": "▽", "type": "trans"}
-  - {"t": "M←"}
-  - {"t": "M↓"}
-  - {"t": "M→"}
-  - {"t": "▽", "type": "trans"}
-  - {"t": "▽", "type": "trans"}
-  - {"t": "▽", "type": "trans"}
-  - {"t": "▽", "type": "trans"}
-  - {"t": "▽", "type": "trans"}
-  - {"t": "▽", "type": "trans"}
-  - {"t": "▽", "type": "trans"}
-  - {"t": "▽", "type": "trans held"}
-  - {"t": "Play"}
-  - {"t": "▽", "type": "trans"}
-  - {"t": "▽", "type": "trans"}
-  - {"t": "▽", "type": "trans"}
-  - {"t": "▽", "type": "trans"}
-  - {"t": "▽", "type": "trans"}
-  - {"t": "▽", "type": "trans"}
-  - {"t": "▽", "type": "trans"}
-  - {"t": "▽", "type": "trans"}
-  - {"t": "Prev"}
-  - {"t": "Next"}
-  - {"t": "▽", "type": "trans"}
-  - {"t": "▽", "type": "trans"}
-  - {"t": "▽", "type": "trans"}
-  - {"t": "▽", "type": "trans"}
-  - {"t": "▽", "type": "trans"}
-  - {"t": "Click"}
-  - {"t": "R-Click"}
-  - {"t": "▽", "type": "trans"}
-  - {"t": "▽", "type": "trans"}
-  - {"t": "Vol+"}
-  - {"t": "Vol−"}
-  - {"t": "Mute"}
-  - {"t": "▽", "type": "trans"}
-  - {"t": "▽", "type": "trans"}
-  - {"t": "▽", "type": "trans"}
-  - {"t": "▽", "type": "trans"}
-  - {"t": "▽", "type": "trans"}
-  - {"t": "▽", "type": "trans"}
-  - {"t": "▽", "type": "trans"}
-  - {"t": "Back"}
+  - {"t": "Boot", "type": "led-ff0f0f"}
