@@ -1,23 +1,39 @@
 {
-  "layout_id": "default",
-  "title": "Moonlander Default Layout",
+  "layout_id": "Jz7d9",
+  "title": "gLayout",
   "geometry": "moonlander",
-  "revision": "x9m4dK",
-  "revision_created": "2025-12-09 14:22:24 UTC",
+  "revision": "dPl3B9",
+  "revision_created": "2026-12-22 01:35:11 UTC",
   "qmk_version": "25.0",
   "change_note": "Keyboard layout edited.",
   "layers": [
     {
       "position": 0,
-      "title": "Layer"
+      "title": "Alpha"
     },
     {
       "position": 1,
-      "title": "Layer"
+      "title": "Symbols"
     },
     {
       "position": 2,
-      "title": "Layer"
+      "title": "Games"
+    },
+    {
+      "position": 3,
+      "title": "SC"
+    },
+    {
+      "position": 4,
+      "title": "M&B"
+    },
+    {
+      "position": 5,
+      "title": "m&B mome"
+    },
+    {
+      "position": 6,
+      "title": "Config"
     }
   ]
 }
